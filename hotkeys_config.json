@@ -1,0 +1,46 @@
+{
+    "api_key": "",
+    "hotkeys": {
+        "summarized_clipboard": "ctrl+alt+s",
+        "quick_note": "ctrl+alt+n",
+        "explain_code": "ctrl+alt+c",
+        "grammar_check": "ctrl+alt+g",
+        "text_formatting": "ctrl+alt+f",
+        "paraphrase_text": "ctrl+alt+p",
+        "pomodoro_timer": "ctrl+alt+shift+p",
+        "math_calculator": "ctrl+alt+m",
+        "open_xpenses": "ctrl+shift+alt+x"
+    },
+    "workflow_apps": [
+        "chrome.exe",
+        "notion.exe",
+        "notepad.exe"
+    ],
+    "ai_settings": {
+        "default_language": "English",
+        "code_language": "Python",
+        "max_tokens": 1000
+    },
+    "productivity": {
+        "pomodoro_duration": 25,
+        "break_duration": 5,
+        "long_break_duration": 15,
+        "health_reminders": true,
+        "reminder_interval": 5
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "hotkeys.log"
+    },
+    "tts": {
+        "enabled": true,
+        "voice_rate": 150,
+        "voice_volume": 0.5
+    },
+    "quick_note": {
+        "save_path": "C:\\Users\\YourUsername\\Desktop\\notes"
+    },
+    "apps": {
+        "xpenses_path": "C:\\Users\\YourUsername\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Brave Apps\\Xpenses - Expense Tracker.lnk"
+    }
+}
